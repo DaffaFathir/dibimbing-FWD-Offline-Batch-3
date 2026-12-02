@@ -7,5 +7,3 @@ function sum_to_n(N) {
     return total
 }
 console.log(sum_to_n(5));
-console.log(sum_to_n(6));
-console.log(sum_to_n(3));

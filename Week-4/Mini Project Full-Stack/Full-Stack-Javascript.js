@@ -16,7 +16,7 @@ function hitungNilaiSemester(nilai = []) {
             akumulasi.jumlahGenap += 1;
         }
         return akumulasi;
-    }, {totalGanjil: 0, totalGenap: 0, jumlahGanjil: 0, jumlahGenap: 0});
+    }, {totalGanjil: 0, totalGenap: 0, jumlahGanjil: 0, jumlahGenap: 0})
 
     return {
         totalNilaiSemesterGanjil: hasil.totalGanjil,
@@ -25,7 +25,7 @@ function hitungNilaiSemester(nilai = []) {
         rataRataNilaiSemesterGenap: hasil.totalGenap / hasil.jumlahGenap
     };
 }
-console.log(hitungNilaiSemester(nilaiSemester));
+// console.log(hitungNilaiSemester(nilaiSemester));
 
 // SOAL 2: FUNCTION RETURN ARRAY BILANGAN GENAP DAN GANJIL
 const input = [1, 12, 23, 34, 45, 56, 67, 78, 89, 90]
@@ -40,7 +40,7 @@ function pisahGanjilGenap(...bilangan) {
         return hasil;
     }, {arrayBilanganGenap: [], arrayBilanganGanjil: []});
 }
-console.log(pisahGanjilGenap(...input));
+// console.log(pisahGanjilGenap(...input));
 
 // SOAL 3: MANIPULASI ARRAY OF OBJECT
 const arrayObjectSiswa = [
@@ -62,8 +62,7 @@ function filterSiswaGood(siswa) {
 
     }).filter((dataSiswa) => dataSiswa.rataRataNilai > 85).sort((a, b) => b.id - a.id);
 }
-
-console.log(filterSiswaGood(arrayObjectSiswa));
+// console.log(filterSiswaGood(arrayObjectSiswa));
 
 // SOAL 4: MANIPULASI ARRAY MENGGUNAKAN LODASH
 const people = [

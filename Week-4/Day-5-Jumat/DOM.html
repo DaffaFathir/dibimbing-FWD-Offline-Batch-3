@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM CUYY</title>
+  </head>
+  <style>
+    .bg-salmon{
+        background-color: salmon;
+    }
+    .bg-blue{
+        background-color: blue;
+    }
+  </style>
+  <body>
+    <div class="card">
+      <h1 id="productName">Kaos</h1>
+      <p id="price">Rp89.000</p>
+      <button id="addToCart">Beli</button>
+    </div>
+  </body>
+  <script defer>
+    // console.log(document.getElementsByClassName("card")[0]);
+    // console.log(document.getElementById("price"));
+    // console.log(document.querySelector("#productName"));
+    // console.log(document.querySelector("div.card button"));
+    let harga = document.querySelector("div.card #price")
+    harga.textContent = "Rp8.900.000"
+
+    let judul = document.querySelector("div.card #productName")
+    judul.innerHTML = "Kaos Oblong"
+
+    document.get
+    let tumbas = document.querySelector("#addToCart")
+    // tumbas.disabled = true
+
+    let kartu = document.querySelector("div.card")
+    kartu.classList.add("bg-salmon")
+
+    // Event Listener
+    const onClick = () => {
+        kartu.classList.add("bg-blue") 
+        harga.textContent = "GRATISSS COY HIDUP JOKOWII!!!"  
+    }
+    tumbas.addEventListener("click", onClick)
+  </script>
+</html>

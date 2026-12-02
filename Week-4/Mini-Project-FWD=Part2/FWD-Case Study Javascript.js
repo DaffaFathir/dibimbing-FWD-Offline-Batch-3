@@ -1,3 +1,46 @@
+/*
+----------------------// \\
+---------------------// ¤ \\
+---------------------\\ ¤ //
+----------------------\\ //
+----------------------(___)
+----------------------(___)
+----------------------(___)
+------------__________(___)_________
+-----------\_____/\__/----\__/\_____/
+------------\ _°_[------------]_ _° /
+----------------\_°_¤ ---- ¤_°_/
+--------------------\ °/ \° /
+---------------------|\_°_/|
+---------------------[|\_/|]
+---------------------[|[¤]|]
+---------------------[|;¤;|]
+---------------------[;;¤;;]
+--------------------;;;;¤]|]\
+-------------------;;;;;¤]|]-\
+------------------;;;;;[¤]|]--\
+-----------------;;;;;|[¤]|]---\
+----------------;;;;;[|[¤]|]|---|
+---------------;;;;;[|[¤]|]|---|
+----------------;;;;[|[¤]|/---/
+-----------------;;;[|[¤]/---/
+------------------;;[|[¤/---/
+-------------------;[|[/---/
+--------------------[|/---/
+---------------------/---/
+--------------------/---/|]
+-------------------/---/]|];
+------------------/---/¤]|];;
+-----------------|---|[¤]|];;;
+-----------------|---|[¤]|];;;
+------------------\--|[¤]|];;
+-------------------\-|[¤]|];
+---------------------\|[¤]|]
+----------------------\\¤//
+-----------------------\|/
+------------------------V
+*/
+
 // STRING & NUMBER
 
 // Soal 1: Balik Kata
@@ -10,7 +53,7 @@ const reverseWords = (sentence) => {
     }
     return tampung.join(" ")
 }
-// console.log(reverseWords("     halo    pak cik      gimana  kabarnya "));
+console.log(reverseWords("     halo    pak cik      gimana  kabarnya "));
 
 // Soal 2: Cek Palindrome
 const isPalindrome = (str) => {
@@ -27,8 +70,8 @@ const isPalindrome = (str) => {
     }
     return true
 }
-console.log(isPalindrome("hello world"));
-console.log(isPalindrome("A man, a plan, a canal: Panama"));
+// console.log(isPalindrome("hello world"));
+// console.log(isPalindrome("A man, a plan, a canal: Panama"));
 
 // Soal 3: Format Angka ke Rupiah
 const toRupiah = (amount) => {
@@ -75,7 +118,7 @@ const wordCount = (text) => {
     }
     return hasil
 }
-// console.log(wordCount("Hello hello world!"));
+console.log(wordCount("Hello hello world!"));
 
 // Soal 5: FizzBuzzPlus
 const fizzBuzzPlus = (n) => {
@@ -86,9 +129,7 @@ const fizzBuzzPlus = (n) => {
     }
 
     for (let j = 0; j < arr.length; j++) {
-        if (arr[j] % 105 === 0) {
-            arr[j] = "FizzBuzzPlus"
-        } else if (arr[j] % 15 === 0) {
+        if (arr[j] % 15 === 0) {
             arr[j] = "FizzBuzz"
         } else if (arr[j] % 3 === 0) {
             arr[j] = "Fizz"
